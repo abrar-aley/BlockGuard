@@ -1,6 +1,6 @@
 
 #include <iostream>
-#include "Blockchain.h"
+#include "BlockGuard.h"
 
 using namespace std;
 
